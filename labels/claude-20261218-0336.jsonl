@@ -1,0 +1,20 @@
+{"id": 6683, "inc": 1, "india": 0, "attack_type": "vulnerability", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 6682, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 6677, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 6676, "inc": 1, "india": 0, "attack_type": "ransomware", "victim_org": "8Base", "victim_country": null, "victim_sector": null, "fix": [], "impact": [2, 3]}
+{"id": 6675, "inc": 1, "india": 0, "attack_type": "actively exploited vulnerabilities", "victim_org": null, "victim_country": "United States", "victim_sector": "government", "fix": [6], "impact": [1]}
+{"id": 6674, "inc": 1, "india": 0, "attack_type": "supply chain", "victim_org": "US Air Force Platform One", "victim_country": "United States", "victim_sector": "defense", "fix": [], "impact": [2, 4]}
+{"id": 6672, "inc": 1, "india": 0, "attack_type": "remote code execution", "victim_org": "Node.js", "victim_country": null, "victim_sector": "software", "fix": [3], "impact": [1, 2]}
+{"id": 6671, "inc": 1, "india": 0, "attack_type": "data breach", "victim_org": "Booking.com", "victim_country": null, "victim_sector": "travel", "fix": [], "impact": [1]}
+{"id": 6667, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 6660, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 6658, "inc": 1, "india": 0, "attack_type": "vulnerability", "victim_org": "PHP", "victim_country": null, "victim_sector": "software", "fix": [1, 2], "impact": [5, 7]}
+{"id": 6656, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 6651, "inc": 1, "india": 0, "attack_type": "vulnerability", "victim_org": "PHP", "victim_country": null, "victim_sector": "software", "fix": [], "impact": [1]}
+{"id": 6615, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 6293, "inc": 1, "india": 0, "attack_type": "cyber incident", "victim_org": "National Fusion Lab", "victim_country": "United Kingdom", "victim_sector": "government", "fix": [], "impact": []}
+{"id": 5500, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 5322, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 5311, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
+{"id": 5218, "inc": 1, "india": 1, "attack_type": "data breach", "victim_org": "Shivam Medisoft", "victim_country": "India", "victim_sector": "healthcare", "fix": [], "impact": [1]}
+{"id": 5101, "inc": 0, "india": 0, "attack_type": "", "victim_org": null, "victim_country": null, "victim_sector": null, "fix": [], "impact": []}
